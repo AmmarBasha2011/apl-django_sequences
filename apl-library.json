@@ -1,0 +1,20 @@
+{
+  "name": "django_sequences",
+  "package": "django-sequences",
+  "version": "1.0.0",
+  "title": "مكتبة django_sequences — مكتبة sequences للغة APL للغة APL",
+  "description": "مكتبة sequences للغة APL. كلمات عربية للغة APL تلف حزمة sequences.",
+  "entry": "django_sequences_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-sequences"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_sequences"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_sequences"
+}
