@@ -24,7 +24,7 @@ pip install django-sequences
 
 ## الكلمات اللي بتضيفها
 
-**16 عنصراً عربياً** (الدوال: 12، الثوابت: 4).
+**14 عنصراً عربياً** (الدوال: 10، الثوابت: 4).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -38,8 +38,6 @@ pip install django-sequences
 | `سيكوينسيس_جلب_آخر_قيمة` | `sequences.get_last_value` | دالة |
 | `سيكوينسيس_جلب_التالي_قيم` | `sequences.get_next_values` | دالة |
 | `سيكوينسيس_جلب_التالي_قيمة` | `sequences.get_next_value` | دالة |
-| `سيكوينسيس_ميجراتيونس_0001_ينيتيال_ميجراتيون` | `sequences.migrations.0001_initial.Migration` | دالة |
-| `سيكوينسيس_ميجراتيونس_0002_التير_تسلسل_آخر_ميجراتيون` | `sequences.migrations.0002_alter_sequence_last.Migration` | دالة |
 | `سيكوينسيس_MYSQL_وبسيرت` | `sequences.MYSQL_UPSERT` | ثابت |
 | `سيكوينسيس_احذف_2` | `sequences.DELETE` | ثابت |
 | `سيكوينسيس_بوستجريسقل_وبسيرت` | `sequences.POSTGRESQL_UPSERT` | ثابت |
